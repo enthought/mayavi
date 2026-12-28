@@ -15,7 +15,7 @@ are unfortunately rather heavy. Fortunately, many of these dependencies are now
 available as wheels on PyPI.  The two critical dependencies are,
 
   1. VTK_
-  2. A GUI toolkit, either PyQt4_, PySide_, PyQt5_ or wxPython_.
+  2. A GUI toolkit, either PySide6_, PyQt6_, or wxPython_.
 
 The latest VTK wheels are available on all the major platforms (Windows,
 MacOS, and Linux), but only for 64 bit machines. Python 3.x is fully supported
@@ -25,19 +25,18 @@ VTK yourself using your particular distribution as discussed in the `General
 Build and Installation instructions
 <https://mayavi.readthedocs.io/en/latest/installation.html#installing-ready-made-distributions>`_
 
-On Python 3.x you will need to install PyQt5_ and wheels are available for
-this. On 2.7.x you have more options, and can use PySide_, PyQt4_, and
-wxPython_. These can be installed from pip or from your package manager.
+The GUI toolkit can be installed from pip or from your package manager. Older
+Qt bindings such as PyQt5 may still work, but they are no longer tested, so
+PySide6_ or PyQt6_ is recommended.
 
 Currently, Mayavi itself should work with the new wxPython 4.x. However,
 traitsui_, pyface_, and other ETS packages do not yet support it so the UI
-will not work correctly. Older versions should work. PyQt/PySide should work
-largely out of the box. PySide2 is still young so YMMV.
+will not work correctly. Older versions should work. PyQt6 and PySide6
+should work largely out of the box.
 
 
-.. _PyQt5: https://pypi.org/project/PyQt5/
-.. _PySide: https://pypi.org/project/PySide
-.. _PyQt4: https://pypi.org/project/PyQt4/
+.. _PySide6: https://pypi.org/project/PySide6/
+.. _PyQt6: https://pypi.org/project/PyQt6/
 .. _wxPython: https://pypi.org/project/wxPython/
 .. _VTK: https://www.vtk.org
 .. _traitsui: https://github.com/enthought/traitsui
@@ -64,7 +63,7 @@ follows::
 
   $ pip install mayavi
 
-  $ pip install PyQt5
+  $ pip install PySide6
 
 Thats it!
 
@@ -95,7 +94,7 @@ simply do the following::
   $ git clone https://github.com/enthought/mayavi.git
   $ cd mayavi
   $ pip install -r requirements.txt
-  $ pip install PyQt5  # replace this with any supported toolkit
+  $ pip install PySide6  # replace this with any supported toolkit
   $ python setup.py install  # or develop
 
 Add the jupyter nbextensions using the instructions in the section above and
