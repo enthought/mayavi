@@ -389,7 +389,7 @@ cases:
     `showEvent`, the exception is unraisable and Qt **aborts the process**
     (exit 134), which no skip inside the test could have caught.
   Both reproduce against pyface and traitsui `main` (checked 2026-08-19), so
-  the skip cannot be keyed on a release yet.  The PySide6 and PyQt5 rows keep
+  the skip cannot be keyed on a release yet.  The PySide6 rows keep
   covering what the tests are for; drop the skip once both are fixed upstream.
 
 ## Outside the layers: `mayavi/`

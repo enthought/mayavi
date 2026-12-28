@@ -101,7 +101,7 @@ jobs:
             numpy: 'numpy==2.3.*'
           - os: ubuntu-latest
             python-version: '3.10'
-            qt-api: 'pyqt5'
+            qt-api: 'pyside6'
             vtk: 'vtk==9.4.*'
       fail-fast: false
     defaults:
