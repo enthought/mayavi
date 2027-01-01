@@ -181,7 +181,7 @@ jobs:
         coverage combine "${{ env.PYTEST_DIR }}"
         coverage xml
         coverage report --show-missing --skip-covered
-    - uses: codecov/codecov-action@v7.1.1
+    - uses: codecov/codecov-action@v7.2.0
       if: '!cancelled()'
       with:
         token: ${{ secrets.CODECOV_TOKEN }}

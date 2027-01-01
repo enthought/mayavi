@@ -162,7 +162,7 @@ jobs:
         coverage combine
         coverage xml
         coverage report --show-missing --skip-covered
-    - uses: codecov/codecov-action@v7.1.1
+    - uses: codecov/codecov-action@v7.2.0
       if: '!cancelled()'
       with:
         token: ${{ secrets.CODECOV_TOKEN }}
@@ -177,7 +177,7 @@ jobs:
         git --no-pager diff --stat
         git status --short --untracked-files=all
     - run: make -C docs site
-    - uses: actions/upload-pages-artifact@v5.0.0
+    - uses: actions/upload-pages-artifact@v5.0.1
       with:
         path: docs/build/site
     - name: Upload the site again, browsable
