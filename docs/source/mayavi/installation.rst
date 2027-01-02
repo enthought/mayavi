@@ -149,7 +149,7 @@ Installing ready-made distributions
 .. _Pythonxy: https://python-xy.github.io/
 .. _Anaconda: https://store.continuum.io/cshop/anaconda/
 .. _pip: https://pip.pypa.io/en/stable/
-.. _PyPA: https://packaging.python.org/en/latest/current/
+.. _PyPA: https://packaging.python.org/en/latest/
 .. _PyPI: https://pypi.python.org/pypi
 
 .. _install-with-edm:
@@ -163,7 +163,7 @@ environments. A major advantage of EDM is its robust state-of-the-art
 management of package dependencies, with support for resolving
 conflicts and ensuring consistent package version sets. It can be
 downloaded from `edmInstaller
-<https://www.enthought.com/products/edm/installers/>`_.
+<https://docs.enthought.com/edm/>`_.
 
 EDM provides Python 2.7.x as well as Python 3.x runtimes. Python 2.7
 is the default version. After installing EDM, mayavi can be easily
